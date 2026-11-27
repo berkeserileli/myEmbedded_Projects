@@ -9,6 +9,7 @@ In this project, it will be touched on;
 ## 1) Why mini electric drill is required for every designer?
 
 First of all, CNC machines tend to take up a relatively large workspace, generate noticeable noise and require manual to specific operational details. In addition, these machines become quite expensive with taxes and extra costs included. With a compact mini electric drill, a designer can manufacture their own 1 & 2 layer PCB's independently at home.
+RPM and Drill Test: https://www.youtube.com/watch?v=ZL1vdHt9zGA 
 
 ![Berk's Mini CNC Drill](myCNC.png)
 
